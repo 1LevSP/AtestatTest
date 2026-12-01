@@ -849,8 +849,8 @@ const quizData = [
         question: "q91",
         imgLink: 'IMG/q91.jpg',
         answers: [
-            { text: "A", correct: true },
-            { text: "B", correct: false },
+            { text: "A", correct: false },
+            { text: "B", correct: true },
         ],
     },
     {
